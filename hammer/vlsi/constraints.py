@@ -385,13 +385,7 @@ OutputLoadConstraint = NamedTuple('OutputLoadConstraint', [
 ])
 
 
-class DelayConstraint(NamedTuple('DelayConstraint', [
-    ('name', str),
-    ('clock', str),
-    ('direction', str),
-    ('delay', TimeValue),
-    ('corner', Optional[str])
-])):
+class DelayConstraint():
     __slots__ = ()
 
     def __new__(cls, name: str, clock: str, direction: str, delay: TimeValue, corner: Optional[str]) -> "DelayConstraint":
